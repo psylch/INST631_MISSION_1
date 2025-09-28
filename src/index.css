@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for better typography and layout */
+body {
+  font-family: 'goudy-old-style', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.02em;
+}
+
+/* Heading font overrides for better design */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'goudy-old-style', serif;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+/* Enhanced typography for modern look */
+.font-display {
+  font-family: 'goudy-old-style', serif;
+  letter-spacing: 0.08em;
+}
+
+/* Serif font for elegant text */
+.font-serif {
+  font-family: 'goudy-old-style', serif;
+  letter-spacing: 0.01em;
+}
+
+/* Monospace font for code and technical content */
+.font-mono {
+  font-family: 'Courier Prime', 'Courier', monospace;
+  letter-spacing: 0.025em;
+}
+
+/* Improved letter spacing for headers */
+.heading-spacing {
+  letter-spacing: 0.05em;
+}
+
+/* Enhanced spacing for titles */
+.title-spacing {
+  letter-spacing: 0.08em;
+}
+
+/* Ultra wide spacing for impact */
+.ultra-wide-spacing {
+  letter-spacing: 0.15em;
+}
+
+/* Better font weights with enhanced styling */
+.font-extralight {
+  font-weight: 200;
+}
+
+.font-light {
+  font-weight: 300;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-extrabold {
+  font-weight: 800;
+}
+
+.font-black {
+  font-weight: 900;
+}
+
+/* Enhanced gradient text effects */
+.gradient-text-enhanced {
+  background: linear-gradient(135deg, #22c55e, #10b981, #059669);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Improved glass morphism effect */
+.glass-effect {
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Better scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom slider styles */
+.slider-custom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f97316, #dc2626);
+  border: 2px solid white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+.slider-custom::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f97316, #dc2626);
+  border: 2px solid white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  border: none;
+}
