@@ -16,7 +16,7 @@ function App() {
         <HeroSection />
         <ResearchBackground />
         <Methodology />
-        <ExperimentSimulation />
+        {/* <ExperimentSimulation /> */}
         <CoreFindings />
         <RoleAnalysis />
         <BalanceView />

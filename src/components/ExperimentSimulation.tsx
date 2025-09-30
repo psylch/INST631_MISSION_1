@@ -316,22 +316,21 @@ export default function ExperimentSimulation() {
               </div>
             </div>
 
-            <div className="bg-gray-800 rounded-xl p-8">
+            <div className="bg-gray-800 rounded-xl p-4 md:p-8">
               <p className="text-gray-300 mb-6">Play Pac-Man to clear your working memory</p>
-              <div className="w-full h-96 bg-gray-700 rounded-lg flex items-center justify-center">
-                <div className="text-center">
-                  <p className="text-gray-400 mb-4">Pac-Man Game Iframe Placeholder</p>
-                  <div className="text-sm text-gray-500">
-                    {/* Iframe will be embedded here */}
-                    <iframe
-                      src="about:blank"
-                      width="100%"
-                      height="300"
-                      className="border border-gray-600 rounded-lg bg-black"
-                      title="Pac-Man Game"
-                    />
-                  </div>
-                </div>
+              <div className="w-full bg-gray-700 rounded-lg overflow-hidden aspect-video">
+                <iframe
+                  style={{width: '100%', height: '100%'}}
+                  title="Pacman"
+                  src="https://codepen.io/njjfaegw-the-animator/embed/WbrwoNO?default-tab=result&theme-id=dark"
+                  loading="lazy"
+                  allowFullScreen={true}
+                  className="border-0 rounded-lg"
+                >
+                  See the Pen <a href="https://codepen.io/njjfaegw-the-animator/pen/WbrwoNO">
+                  Pacman</a> by 李驰浩 (<a href="https://codepen.io/njjfaegw-the-animator">@njjfaegw-the-animator</a>)
+                  on <a href="https://codepen.io">CodePen</a>.
+                </iframe>
               </div>
             </div>
           </div>
